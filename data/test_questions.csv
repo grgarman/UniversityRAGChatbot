@@ -1,0 +1,42 @@
+question_id,question,expected_passage_id,expected_answer
+Q001,What are the ways I can submit my application to Penn State?,P001,Through the MyPennState application or the Common Application.
+Q002,What is the Early Action deadline for domestic first-year applicants?,P002,November 1.
+Q003,"If I skip Early Action, when does Penn State Harrisburg recommend I submit a complete application?",P002,By December 1.
+Q004,When will I get a decision if I meet the Early Action deadline?,P003,By December 24.
+Q005,Do I need SAT or ACT scores to apply as a first-year student?,P004,No. Submitting SAT or ACT scores is optional through Summer/Fall 2026.
+Q006,What does Penn State Harrisburg consider when deciding on first-year admission?,P005,"Grades in all subjects for years nine through eleven, weighted average or class rank for AP or Honors students, required Carnegie units, and standardized test scores."
+Q007,How are transfer students evaluated for admission at Harrisburg?,P006,Based on cumulative collegiate GPA and completion of appropriate prerequisite courses.
+Q008,"Where do I check my application status, and should I call the admissions office to ask?",P007,Check the MyPennState account. Applicants are asked not to call or email just to check status.
+Q009,Do I have to do an admissions interview?,P008,"Not typically. Only special programs such as provisional and education opportunity programs require interviews, though some colleges like Arts and Architecture may use an interview, audition, or portfolio review."
+Q010,"How many first-year students can live on campus at Harrisburg, and how are rooms assigned?",P009,"690 first-year students, assigned first-come, first-served after accepting the offer of admission."
+Q011,Does Penn State favor applicants from certain regions or from private schools?,P010,No. There are no geographic quotas and no distinction between public and private school students.
+Q012,Is a Harrisburg degree the same as one from University Park?,P011,"Yes, graduates receive the same Pennsylvania State University diploma."
+Q013,How can I look for an off-campus place to live or find a roommate?,P012,Use the Off-Campus Housing page listings and the Roommate Selection Service.
+Q014,How do newly admitted students pick their first-semester classes?,P013,At New Student Orientation (NSO).
+Q015,Do I have to name a second-choice campus on my application?,P014,"Yes. A first-choice and an alternate-choice campus are required, and the first choice is reviewed first."
+Q016,How is the application fee paid?,P015,The nonrefundable fee is paid by credit card.
+Q017,How many bachelor's degree programs does Harrisburg offer?,P016,More than 40.
+Q018,What is the street address of the Harrisburg campus?,P017,"777 West Harrisburg Pike, Middletown, PA 17057."
+Q019,What is the 2026-27 annual tuition and fee total for a full-time Pennsylvania resident at Harrisburg?,P018,"$16,018, which is $15,388 tuition plus a $630 student fee."
+Q020,What does a full-time out-of-state student pay in tuition and fees per year at Harrisburg in 2026-27?,P018,"$27,534, which is $26,904 tuition plus a $630 student fee."
+Q021,"What is the estimated total for tuition, housing and food for a first-year Pennsylvania resident?",P019,"$32,920."
+Q022,How much per credit hour does a part-time Pennsylvania resident pay for lower division courses?,P020,$641 per credit hour.
+Q023,What is the per-credit upper division rate for a Pennsylvania resident in an engineering program?,P021,$775 per credit hour.
+Q024,How much does a Pennsylvania resident save by attending Harrisburg instead of University Park?,P022,"$5,180 per year, comparing $16,018 at Harrisburg to $21,198 at University Park."
+Q025,What number do I call to talk with a financial aid counselor?,P023,717-948-6307.
+Q026,Which costs show up on my student account statement?,P024,"Tuition and fees, plus food and housing if living on campus."
+Q027,When do fall and spring billing statements go out?,P025,August for the fall semester and December for the spring semester.
+Q028,Will a course I drop early show up on my academic record?,P026,No. Courses dropped before the regular drop deadline do not appear on the academic record.
+Q029,At what point in the semester is the late drop deadline?,P026,When approximately 80 percent of the course is complete.
+Q030,What does it cost to late drop a course?,P027,"$6 per course, and the course is recorded on the student record."
+Q031,What do I need to add a course after the add period has ended?,P028,"Permission including the course instructor's signature, plus a $6 fee per course."
+Q032,What was the fall 2026 late drop deadline?,P029,"Friday, November 13 at 11:59 p.m. Eastern."
+Q033,Can I drop the only class on my schedule?,P030,No. Dropping the last or only course must be done through a withdrawal.
+Q034,How do I take a class without getting credit or a letter grade?,P031,"Take it as an audit, processed before the semester or during the add period."
+Q035,What policy decides how much tuition I owe if I drop after the regular deadline?,P032,The Tuition Adjustment Policy.
+Q036,About how many clubs does Penn State Harrisburg have?,P033,Over 100 clubs and organizations.
+Q037,What are the office hours for Student Engagement?,P034,"Monday through Friday, 8:00 a.m. to 5:00 p.m."
+Q038,What does CLASP stand for?,P034,Chancellors Leadership Access Student Program.
+Q039,Which business-related clubs can I join at Harrisburg?,P035,"FBLA Collegiate, the Entrepreneurship and Management Club, Cyber Lions, the Finance Club, and the Women in Cybersecurity student chapter."
+Q040,Are there any clubs for psychology majors?,P036,"Yes, the Psychology Club and Psi Chi, the National Honor Society in Psychology."
+Q041,Where can I browse student organizations by campus?,P037,Penn State Discover.
